@@ -11,3 +11,8 @@ Feature: Catalogo de productos
     Given  que el usuario esta en el catalogo
     When busca el producto "Laptop"
     Then deberia ver productos que contengan "Laptop"
+
+  Scenario: Filtrar productos por categoría
+      Given que el usuario esta en el catalogo
+      When filtra por la categoria "Electronics"
+      Then deberia ver solo productos de la categoria "Electronics"
